@@ -37,9 +37,7 @@ I care about shipping software that is both **reliable to deploy** and **well te
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" height="32" alt="Ansible" title="Ansible" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" height="32" alt="Terraform" title="Terraform" />
   <img src="https://raw.githubusercontent.com/cncf/artwork/main/projects/argo/icon/color/argo-icon-color.svg" height="32" alt="Argo" title="Argo" />
-
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" />
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="32" alt="Git" title="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" />
   <img src="https://cdn.simpleicons.org/snyk" height="32" alt="Snyk" title="Snyk" />
   <img src="https://cdn.simpleicons.org/apachemaven" height="32" alt="Maven" title="Maven" />
 </p>
