@@ -84,5 +84,3 @@
 
 ## Reach me
 
-* **Email:** [mostafaelkafrawyy@gmail.com](mailto:your.email@example.com)
-* **LinkedIn:** [https://www.linkedin.com/in/mostafa-elkafrawy-875334233/](https://www.linkedin.com/in/mostafa-elkafrawy-875334233/)
